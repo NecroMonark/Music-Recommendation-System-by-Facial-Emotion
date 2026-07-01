@@ -1,0 +1,33 @@
+music_recommendation_facial_emotion/
+├── README.md
+├── requirements.txt
+├── .env
+├── .gitignore
+├── main.py
+├── app.py (Streamlit web app)
+├── config/
+│   └── config.py
+├── src/
+│   ├── __init__.py
+│   ├── emotion_detector/
+│   │   ├── __init__.py
+│   │   ├── emotion_model.py
+│   │   ├── face_detector.py
+│   │   └── real_time_detector.py
+│   ├── music_recommender/
+│   │   ├── __init__.py
+│   │   ├── music_database.py
+│   │   ├── recommender.py
+│   │   └── youtube_search.py
+│   └── utils/
+│       ├── __init__.py
+│       └── helpers.py
+├── data/
+│   └── music_dataset/
+│       └── music_by_emotion.csv
+├── models/
+│   └── (pre-trained emotion model will be downloaded)
+├── tests/
+│   └── test_emotion_detection.py
+└── docs/
+    └── USAGE.md
